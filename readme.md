@@ -87,3 +87,7 @@ Eksik bir kaynak mı gördün? Bir önerin mi var?
 <p align="center">
   <sub>Made with ❤️ by Turkish Developer Community</sub>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
